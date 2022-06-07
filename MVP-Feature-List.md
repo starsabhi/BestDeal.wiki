@@ -13,7 +13,7 @@
 ## 3. Order
 * Logged-in user can create order by adding product in order
 * Logged-in user can view their order
-* Logged-in user order can be updated or deleted
+* logged in users can update and delete their own order
 
 ## Bonus
 * Sorting product with different Category on home page
