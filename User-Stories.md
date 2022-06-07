@@ -91,9 +91,9 @@
 
 **DELETE**
 
-* As logged-in user only I will be able delete product from my cart
+* As logged-in user only I will be able delete product from my order
 
 `Acceptance Criteria`
-- [ ] As logged-in user in my Order detail page there will be delete button in front of each product in cart
+- [ ] As logged-in user in my order detail page there will be delete button in front of each product in cart
 - [ ] After clicking on delete button modal will pop up on screen for confirmation
 - [ ] After clicking 'Yes' confirmation modal that product will be deleted from Order  
