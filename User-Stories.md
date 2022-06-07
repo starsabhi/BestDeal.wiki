@@ -41,7 +41,7 @@
 * As logged-in or logged out user I can view reviews on product detail page.
 
  `Acceptance Criteria`
-- [ ] After product information there will be reviews section, where anyone can see all reviews for that product 
+- [ ] Below product information there will be reviews section, where anyone can see all reviews for that product 
 
 **UPDATE**
 
