@@ -1,4 +1,5 @@
-![image](https://user-images.githubusercontent.com/95883222/172428786-95c766b8-8222-447a-9ebf-4b12422ec9b2.png)
+![image](https://user-images.githubusercontent.com/95883222/172433389-79cbb757-2c67-4468-8b5f-d16130979769.png)
+
 
 #  Users
 |column name | data type | details  |
@@ -34,6 +35,8 @@
 | rating | integer | not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* review belongsTo user
+* review belongsTo product
 
 
 
