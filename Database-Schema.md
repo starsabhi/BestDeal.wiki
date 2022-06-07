@@ -10,3 +10,12 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * Index on email, unique: true
+
+#  products
+|column name | data type | details  |
+|------------|-----------|----------|
+|   id       | integer   | not null, primary key|
+| name| str | not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+* Index on email, unique: true
