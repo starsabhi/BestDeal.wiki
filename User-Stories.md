@@ -53,7 +53,7 @@
 
 **DELETE**
 
-* As logged-in only I will be able to delete my own review
+* As logged-in user only I will be able to delete my own review
 
 `Acceptance Criteria`
 - [ ] As logged-in user only I can view delete button in my review box on product detail page
