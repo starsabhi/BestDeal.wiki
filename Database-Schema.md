@@ -47,5 +47,6 @@
 | quantity | integer | not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-
+* cart belongsTo user
+* cart belongsTo product
 
