@@ -23,7 +23,7 @@
 |updated_at|datetime|not null|
 
 
-#  Products
+#  Review
 |column name | data type | details  |
 |------------|-----------|----------|
 |   id       | integer   | not null, primary key|
