@@ -38,5 +38,14 @@
 * review belongsTo user
 * review belongsTo product
 
+#  Cart
+|column name | data type | details  |
+|------------|-----------|----------|
+|   id       | integer   | not null, primary key|
+|   userId  | integer   | not null, foreign key|
+|   productId  | integer   | not null, foreign key|
+| quantity | integer | not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
 
