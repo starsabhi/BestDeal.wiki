@@ -1,3 +1,4 @@
+* BestDeal is web application where you can find best product with great price.
 ## 1. New account creation, login, and guest/demo login
 * User can sign-up, login, log out 
 * User can  use demo login for trying out this app
