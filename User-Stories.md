@@ -48,7 +48,7 @@
 * As logged-in user only I will be able to update only my own reviews
 
 `Acceptance Criteria`
-- [ ] As logged-in user only I can view edit a review button in your review box on product detail page
+- [ ] As logged-in user only I can view edit a review button in my review box on product detail page
 - [ ] After clicking on it modal will pop up and you can edit and submit review with valid form fields
 
 **DELETE**
