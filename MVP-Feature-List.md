@@ -10,9 +10,10 @@
 * logged in users can update and delete their own review
 * all users can view reviews
 
-## 3. Cart
-* Logged-in user can add product to their cart
-* Logged-in user cart can be updated or deleted
+## 3. Order
+* Logged-in user can create order by adding product in order
+* Logged-in user can view their order
+* Logged-in user order can be updated or deleted
 
 ## Bonus
 * Sorting product with different Category on home page
