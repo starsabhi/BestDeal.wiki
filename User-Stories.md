@@ -70,7 +70,7 @@
 `Acceptance Criteria`
 - [ ] As logged-in user I can view 'Add To Cart' button in product detail page
 - [ ] If you are not logged-in 'Add To Cart' button will redirect you to sign-up page
-- [ ] After clicking on 'Add To Cart' button that product will be added in your cart 
+- [ ] After clicking on 'Add To Cart' button that product will be added in my cart 
 
 **Read**
 
