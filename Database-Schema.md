@@ -9,6 +9,7 @@
 |password|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* Index on username , unique: true
 * Index on email, unique: true
 
 #  products
