@@ -9,14 +9,19 @@
 |password|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-* Index on username , unique: true
-* Index on email, unique: true
 
 #  products
 |column name | data type | details  |
 |------------|-----------|----------|
 |   id       | integer   | not null, primary key|
 | name| str | not null|
+| price| float | not null|
+| description| text | not null|
+| productInfo| text | not null|
+| category| str | not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-* Index on email, unique: true
+
+
+
+
