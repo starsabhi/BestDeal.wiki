@@ -30,7 +30,7 @@
 
 **CREATE**
 
-* As only logged-in I will be able to write review about product on product detail page
+* As logged-in user I will be able to write review about product on product detail page
 
 `Acceptance Criteria`
 - [ ] As only logged-in user can view Write a review button in product detail page
@@ -45,18 +45,55 @@
 
 **UPDATE**
 
-* As only logged-in I will be able to update only my own reviews
+* As logged-in only I will be able to update only my own reviews
 
 `Acceptance Criteria`
-- [ ] As only logged-in user only I can view edit a review button in your review box on product detail page
+- [ ] As logged-in user only I can view edit a review button in your review box on product detail page
 - [ ] After clicking on it modal will pop up and you can edit and submit review with valid form fields
 
 **DELETE**
 
-* As only logged-in I will be able to delete my own review
+* As logged-in only I will be able to delete my own review
 
 `Acceptance Criteria`
-- [ ] As only logged-in user only I can view delete button in your review box on product detail page
-- [ ] After clicking on it modal will pop up for conformation
-- [ ] After clicking 'Yes' on conformation modal my review will be deleted permanently  
+- [ ] As logged-in user only I can view delete button in my review box on product detail page
+- [ ] After clicking on it modal will pop up for confirmation
+- [ ] After clicking 'Yes' confirmation modal my review will be deleted permanently  
 
+
+## Cart (FULL CRUD)
+
+**CREATE**
+
+* As logged-in I will be able select my product and add them to my cart
+
+`Acceptance Criteria`
+- [ ] As logged-in user I can view 'Add To Cart' button in product detail page
+- [ ] If you are not logged-in 'Add To Cart' button will redirect you to sign-up page
+- [ ] After clicking on 'Add To Cart' button that product will be added in your cart 
+
+**Read**
+
+* As logged-in user only I will be able to view my cart details (How many product did I choose,..)
+
+`Acceptance Criteria`
+- [ ] As logged-in user only I will be able to Cart icon will be visible in Nav Bar with total number of items
+- [ ] After clicking on Cart icon I will be redirect to cart detail page where I can view all product that was added by me 
+
+**Update**
+
+* As logged-in user only I will be able edit my cart where I can edit total number of items of same product in my cart
+
+`Acceptance Criteria`
+- [ ] As logged-in user in my cart detail page only I will be able to see total number of items inside input box
+- [ ] In input box I can update total number of same item
+
+
+**DELETE**
+
+* As logged-in user only I will be able delete product from my cart
+
+`Acceptance Criteria`
+- [ ] As logged-in user in my cart detail page there will be delete button in front of each product in cart
+- [ ] After clicking on delete button modal will pop up on screen for confirmation
+- [ ] After clicking 'Yes' confirmation modal that product will be deleted from cart  
