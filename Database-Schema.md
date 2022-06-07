@@ -10,7 +10,7 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-#  products
+#  Products
 |column name | data type | details  |
 |------------|-----------|----------|
 |   id       | integer   | not null, primary key|
@@ -22,6 +22,16 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
+
+#  Products
+|column name | data type | details  |
+|------------|-----------|----------|
+|   id       | integer   | not null, primary key|
+|   userId  | integer   | not null, foreign key|
+| content| text | not null|
+| rating | integer | not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
 
 
