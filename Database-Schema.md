@@ -1,1 +1,12 @@
 ![image](https://user-images.githubusercontent.com/95883222/172428786-95c766b8-8222-447a-9ebf-4b12422ec9b2.png)
+
+#  Users
+|column name | data type | details  |
+|------------|-----------|----------|
+|   id       | integer   | not null, primary key|
+| username | string | unique, not null|
+|email|string|not null, unique, indexed|
+|password|string|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+* Index on email, unique: true
