@@ -40,15 +40,16 @@
 * review belongsTo user
 * review belongsTo product
 
-#  Cart
+#  Order
 |column name | data type | details  |
 |------------|-----------|----------|
 |   id       | integer   | not null, primary key|
 |   userId  | integer   | not null, foreign key|
-|   productId  | integer   | not null, foreign key|
+|    totalPrice| integer   | not null|
 | quantity | integer | not null|
+| placed | boolean | not null |
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-* cart belongsTo user
-* cart belongsTo product
+* order belongsTo user
+*  belongsTo product
 
