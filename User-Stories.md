@@ -61,31 +61,31 @@
 - [ ] After clicking 'Yes' confirmation modal my review will be deleted permanently  
 
 
-## Cart (FULL CRUD)
+## Order (FULL CRUD)
 
 **CREATE**
 
-* As logged-in I will be able select my product and add them to my cart
+* As logged-in I will be able select my product and add them to my order
 
 `Acceptance Criteria`
-- [ ] As logged-in user I can view 'Add To Cart' button in product detail page
-- [ ] If you are not logged-in 'Add To Cart' button will redirect you to sign-up page
-- [ ] After clicking on 'Add To Cart' button that product will be added in my cart 
+- [ ] As logged-in user I can view 'Add To Order' button in product detail page
+- [ ] If you are not logged-in 'Add To order' button will redirect you to sign-up page
+- [ ] After clicking on 'Add To Order' button that product will be added in my Order 
 
 **Read**
 
-* As logged-in user only I will be able to view my cart details (How many product did I choose,..)
+* As logged-in user only I will be able to view my order details (How many product did I choose,..)
 
 `Acceptance Criteria`
-- [ ] As logged-in user only I will be able to Cart icon will be visible in Nav Bar with total number of items
-- [ ] After clicking on Cart icon I will be redirect to cart detail page where I can view all product that was added by me 
+- [ ] As logged-in user only I will be able to MyOrder icon will be visible in Nav Bar with total number of items
+- [ ] After clicking on MyOrder icon I will be redirect to Order detail page where I can view all product that was added by me 
 
 **Update**
 
-* As logged-in user only I will be able edit my cart where I can edit total number of items of same product in my cart
+* As logged-in user only I will be able edit my Order where I can edit total number of items of same product in my orderList
 
 `Acceptance Criteria`
-- [ ] As logged-in user in my cart detail page only I will be able to see total number of items inside input box
+- [ ] As logged-in user in my order detail page only I will be able to see total number of items inside input box
 - [ ] In input box I can update total number of same item
 
 
@@ -94,6 +94,6 @@
 * As logged-in user only I will be able delete product from my cart
 
 `Acceptance Criteria`
-- [ ] As logged-in user in my cart detail page there will be delete button in front of each product in cart
+- [ ] As logged-in user in my Order detail page there will be delete button in front of each product in cart
 - [ ] After clicking on delete button modal will pop up on screen for confirmation
-- [ ] After clicking 'Yes' confirmation modal that product will be deleted from cart  
+- [ ] After clicking 'Yes' confirmation modal that product will be deleted from Order  
