@@ -17,3 +17,7 @@
 **Acceptance Criteria**
 - [ ] As you enter correct BestDeal site, It will automatically will show you home page with best product with best prices
 - [ ] If you are in any other page in BestDeal app only one click on logo in Nav bar will take you up to Home page.
+
+## Product detail page
+* As logged-in user or logged-out user or just visitor of BestDeal site, I will be able visit Home page
+
