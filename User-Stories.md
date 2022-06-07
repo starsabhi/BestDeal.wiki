@@ -33,6 +33,30 @@
 * As only logged-in I will be able to write review about product on product detail page
 
 **Acceptance Criteria**
-- [ ] As only logged-in user can see Write a review button.
+- [ ] As only logged-in user can view Write a review button in product detail page
 - [ ] After clicking on it modal will pop up and you can submit review with valid form fields
- 
+
+**READ**
+
+* As logged-in or logged out user you can view reviews on product detail page.
+
+ **Acceptance Criteria**
+- [ ] After product information there will be reviews section, where anyone can see all reviews for that product 
+
+**UPDATE**
+
+* As only logged-in I will be able to update only my own reviews
+
+**Acceptance Criteria**
+- [ ] As only logged-in user only I can view edit a review button in your review box on product detail page
+- [ ] After clicking on it modal will pop up and you can edit and submit review with valid form fields
+
+**DELETE**
+
+* As only logged-in I will be able to delete my own review
+
+**Acceptance Criteria**
+- [ ] As only logged-in user only I can view delete button in your review box on product detail page
+- [ ] After clicking on it modal will pop up for conformation
+- [ ] After clicking 'Yes' on conformation modal my review will be deleted permanently  
+
