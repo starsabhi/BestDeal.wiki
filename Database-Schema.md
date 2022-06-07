@@ -28,6 +28,8 @@
 | category| string | not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* product belongsTo order
+* product hasMany OrderList
 
 
 #  Reviews
@@ -53,5 +55,15 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * order belongsTo user
-*  belongsTo product
+* order belongsTo product
+
+#  OrderList
+|column name | data type | details  |
+|------------|-----------|----------|
+|   id       | integer   | not null, primary key, unique|
+|   orderId  | integer   | not null, foreign key|
+|   productId  | integer   | not null, foreign key|
+* OrderList belongs to order
+* order hasMany products
+* 
 
