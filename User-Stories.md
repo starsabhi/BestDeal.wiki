@@ -99,7 +99,7 @@
 - [ ] After clicking 'Yes' confirmation modal that product will be deleted from Order  
 
 
-## Cart (FULL CRUD)
+## Shopping Cart (FULL CRUD)
 
 **CREATE**
 
@@ -109,3 +109,29 @@
 - [ ] As logged-in user I can view 'Add To Cart' button in product detail page
 - [ ] If you are not logged-in 'Add To Cart' button will redirect you to sign-up page
 - [ ] After clicking on 'Add To Cart' button that product will be added in my Order 
+
+
+**Read**
+
+* As logged-in user only I will be able to view my cart (How many product did I choose,..)
+
+`Acceptance Criteria`
+- [ ] As logged-in user only I will be able to Cart icon will be visible in Nav Bar with total number of items
+- [ ] After clicking on Cart icon I will be redirect to Cart detail page where I can view all product that was added by me 
+
+**Update**
+
+* As logged-in user only I will be able edit my Cart where I can edit total number of items of same product in my CartList
+
+`Acceptance Criteria`
+- [ ] As logged-in user in my cart detail page only I will be able to see total number of items inside input box
+- [ ] In input box I can update total number of same item
+
+**DELETE**
+
+* As logged-in user only I will be able delete product from my Shipping Cart
+
+`Acceptance Criteria`
+- [ ] As logged-in user in my shopping Cart detail page there will be delete button in front of each product in cart
+- [ ] After clicking on delete button modal will pop up on screen for confirmation
+- [ ] After clicking 'Yes' confirmation modal that product will be deleted from Cart
