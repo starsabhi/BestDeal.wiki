@@ -45,7 +45,7 @@
 
 **UPDATE**
 
-* As logged-in only I will be able to update only my own reviews
+* As logged-in user only I will be able to update only my own reviews
 
 `Acceptance Criteria`
 - [ ] As logged-in user only I can view edit a review button in your review box on product detail page
