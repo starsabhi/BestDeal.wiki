@@ -97,3 +97,15 @@
 - [ ] As logged-in user in my order detail page there will be delete button in front of each product in cart
 - [ ] After clicking on delete button modal will pop up on screen for confirmation
 - [ ] After clicking 'Yes' confirmation modal that product will be deleted from Order  
+
+
+## Cart (FULL CRUD)
+
+**CREATE**
+
+* As logged-in I will be able select my product and add them to my cart
+
+`Acceptance Criteria`
+- [ ] As logged-in user I can view 'Add To Cart' button in product detail page
+- [ ] If you are not logged-in 'Add To Cart' button will redirect you to sign-up page
+- [ ] After clicking on 'Add To Cart' button that product will be added in my Order 
