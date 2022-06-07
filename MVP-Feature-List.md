@@ -15,6 +15,11 @@
 * Logged-in user can view their order
 * logged in users can update and delete their own order
 
+## 4. Cart
+* Logged-in user can create order by adding product in cart
+* Logged-in user can view their shopping cart
+* logged in users can update and delete their own shopping cart
+
 ## Bonus
 * Sorting product with different Category on home page
 * Adding rating with reviews
