@@ -20,6 +20,7 @@
 |   id       | integer   | not null, primary key|
 | name| string | not null|
 | price| float | not null|
+| imageUrl| string | not null|
 | description| text | not null|
 | productInfo| text | not null|
 | category| string | not null|
