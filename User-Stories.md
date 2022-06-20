@@ -14,7 +14,7 @@
 - [ ] After submitting valid form user will redirect to home page.
 
 # Home page
-* As logged-in user or logged-out user or just visitor of BestDeal site, I will be able visit Home page
+* As logged-in user user or just visitor of BestDeal site, I will be able visit Home page
 
 `Acceptance Criteria`
 - [ ] As you enter correct BestDeal site, It will automatically will show you home page with best product with best prices
@@ -68,25 +68,28 @@
 * As logged-in I will be able select my product and add them to my order
 
 `Acceptance Criteria`
-- [ ] As logged-in user I can view 'Add To Order' button in product detail page
-- [ ] If you are not logged-in 'Add To order' button will redirect you to sign-up page
+- [ ] As logged-in user I can view 'Confirm Order' button in order review page
+- [ ] After clicking on it, modal will pop up for final conformation and order will be added to your orders page
 - [ ] After clicking on 'Add To Order' button that product will be added in my Order 
 
 **Read**
 
-* As logged-in user only I will be able to view my order details (How many product did I choose,..)
+* As logged-in user only I will be able to view my order details or my previous orders (How many product did I choose,..)
 
 `Acceptance Criteria`
-- [ ] As logged-in user only I will be able to MyOrder icon will be visible in Nav Bar with total number of items
+- [ ] As logged-in user only I will be able to MyOrder button will be visible in Nav Bar with total number of items
 - [ ] After clicking on MyOrder icon I will be redirect to Order detail page where I can view all product that was added by me 
 
 **Update**
 
-* As logged-in user only I will be able edit my Order where I can edit total number of items of same product in my orderList
+* As logged-in user only I will be able edit my Order (only if it order is not completed) where I can edit total number of items of same product in my order List
 
 `Acceptance Criteria`
-- [ ] As logged-in user in my order detail page only I will be able to see total number of items inside input box
-- [ ] In input box I can update total number of same item
+- [ ] As logged-in user in my order detail page only I will be able to see total number of items 
+- [ ] only if order is not completed update button will visible to me
+- [ ] after clicking on update button it will redirect to me for update order page 
+- [ ] In  update order page there will be update button after clicking modal will pop up and you can update quantity of that item
+- [ ] After submission update order you can see changes made in your order in order detail page 
 
 
 **DELETE**
@@ -94,9 +97,8 @@
 * As logged-in user only I will be able delete product from my order
 
 `Acceptance Criteria`
-- [ ] As logged-in user in my order detail page there will be delete button in front of each product in cart
-- [ ] After clicking on delete button modal will pop up on screen for confirmation
-- [ ] After clicking 'Yes' confirmation modal that product will be deleted from Order  
+- [ ] As logged-in user in my order detail page there will be delete button in front of each order box
+- [ ] After clicking 'delete' button' that product will be deleted from Order  
 
 
 ## Shopping Cart (FULL CRUD)
@@ -107,7 +109,6 @@
 
 `Acceptance Criteria`
 - [ ] As logged-in user I can view 'Add To Cart' button in product detail page
-- [ ] If you are not logged-in 'Add To Cart' button will redirect you to sign-up page
 - [ ] After clicking on 'Add To Cart' button that product will be added in my Order 
 
 
@@ -124,8 +125,9 @@
 * As logged-in user only I will be able edit my Cart where I can edit total number of items of same product in my CartList
 
 `Acceptance Criteria`
-- [ ] As logged-in user in my cart detail page only I will be able to see total number of items inside input box
-- [ ] In input box I can update total number of same item
+- [ ] As logged-in user in my cart detail page only I will be able to see total number of items 
+- [ ] After clicking update button which is inside each item box modal will pop up for update quantity  
+- [ ] After selecting item quantity that 
 
 **DELETE**
 
