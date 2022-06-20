@@ -13,16 +13,28 @@
 - [ ] After clicking on Log-in button visitor will redirect to log-in page
 - [ ] After submitting valid form user will redirect to home page.
 
+# Splash Page
+* Anyone who write correct url or click on BESTDEAL Site will be first directed to splash page
+`Acceptance Criteria`
+- [ ] please enter correct url `https://bestdeal-zone.herokuapp.com/` 
+
+* As a  user I can view BESTDEAL splash page
+`Acceptance Criteria`
+- [ ] As a login user when you logged out. You will be redirected to splash page.
+
+
 # Home page
-* As logged-in user user or just visitor of BestDeal site, I will be able visit Home page
+* As logged-in user user of BestDeal site, I will be able visit Home page after clicking BESTDEAL icon in nav bar
 
 `Acceptance Criteria`
-- [ ] As you enter correct BestDeal site, It will automatically will show you home page with best product with best prices
 - [ ] If you are in any other page in BestDeal app only one click on logo in Nav bar will take you up to Home page.
 
-## Product detail page
-* As logged-in user or logged-out user or just visitor of BestDeal site, I will be able click on product which are listed in home page which will take me to product detail page.
+* If you are logged out user and want to visit products page there will be button with changes size on splash page which will redirect you to products page.
+`Acceptance Criteria`
+- [ ] On splash page there will button with changing size on splash page which will redirect you to products page. Where you can view all products
 
+## Product detail page
+* As logged-in user  I will be able click on product which are listed in home page which will take me to product detail page.
 `Acceptance Criteria`
 - [ ] All product shown are home page must be clickable with images
 
