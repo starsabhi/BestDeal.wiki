@@ -135,5 +135,4 @@
 
 `Acceptance Criteria`
 - [ ] As logged-in user in my shopping Cart detail page there will be delete button in front of each product in cart
-- [ ] After clicking on delete button modal will pop up on screen for confirmation
-- [ ] After clicking 'Yes' confirmation modal that product will be deleted from Cart
+- [ ] After clicking 'delete' button that product (with all quantities) will be deleted from Cart
